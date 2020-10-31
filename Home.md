@@ -12,7 +12,7 @@
 <br><img width="214" alt="drone9" src="https://user-images.githubusercontent.com/60819602/94944906-e38bb200-0514-11eb-846f-1c8a8a9d03c9.png">
 
 ## Arduinoによるデジタル可変抵抗の制御
-プロポの制御にはArduinoを用います．また，これまで人の手で動かしていた可変抵抗の代わりにArduinoで抵抗値を変えるため，デジタル可変抵抗（AD5206, 6チャンネル、256ポジション）というものを使います．Arduinoにデジタル可変抵抗を装着するためにブレッドボードとジャンパー線を用います．
+プロポの制御にはArduinoを用います．また，これまで人の手で動かしていた可変抵抗の代わりにArduinoで抵抗値を変えるため，デジタル可変抵抗（AD5206, 6チャンネル、256ポジション）というものを使います．Arduinoとデジタル可変抵抗を繋ぐためにブレッドボードとジャンパー線を用います．接続は回路図のように行います．
 <br><img width="390" alt="drone11" src="https://user-images.githubusercontent.com/60819602/94944911-e4244880-0514-11eb-8afa-4f2614f47611.png">
 <br><img width="974" alt="drone12" src="https://user-images.githubusercontent.com/60819602/94944913-e4244880-0514-11eb-9de6-91d59fe3f1cc.png">
 
