@@ -5,16 +5,16 @@
 このように指で動かした幅に比例して回転数を変えるため，リモコンは比例という意味のプロポーショナルを略した「プロポ」と呼ばれています．
 以下ではリモコンのことをプロポと呼んでいきます．
 
-<br><img width="245" alt="drone8" src="https://user-images.githubusercontent.com/60819602/94944905-e2f31b80-0514-11eb-8446-c2af3d2a4100.png">
+<br><img width="300" alt="drone8" src="https://user-images.githubusercontent.com/60819602/94944905-e2f31b80-0514-11eb-8446-c2af3d2a4100.png">
 
 ## プロポの分解
 まずはプロポを分解します．この時，はんだごてとはんだ吸い取り線，はんだ吸い取り器を使って可変抵抗も外します．可変抵抗がついている時の写真が残っていませんでしたが取ると写真のようになりました．なかなか取れない時には高めの温度のはんだごてを使ってみると良いかもしれません．
-<br><img width="214" alt="drone9" src="https://user-images.githubusercontent.com/60819602/94944906-e38bb200-0514-11eb-846f-1c8a8a9d03c9.png">
+<br><img width="300" alt="drone9" src="https://user-images.githubusercontent.com/60819602/94944906-e38bb200-0514-11eb-846f-1c8a8a9d03c9.png">
 
 ## Arduinoによるデジタル可変抵抗の制御
 プロポの制御にはArduinoを用います．また，これまで人の手で動かしていた可変抵抗の代わりにArduinoで抵抗値を変えるため，デジタル可変抵抗（AD5206, 6チャンネル、256ポジション）というものを使います．Arduinoとデジタル可変抵抗を繋ぐためにブレッドボードとジャンパー線を用います．接続は回路図のように行います．スロットル，エルロン，ラダー，エレベーターの４つの動きに対してそれぞれ1つずつデジタル可変抵抗を繋ぐと全ての動きに対して制御できますが，まずはスロットルのみを試してみると良いと思います．プロポに表示される値が一度0になってから値を上げていかないと回らないかもしれません．
-<br><img width="390" alt="drone11" src="https://user-images.githubusercontent.com/60819602/94944911-e4244880-0514-11eb-8afa-4f2614f47611.png">
-<br><img width="974" alt="drone12" src="https://user-images.githubusercontent.com/60819602/94944913-e4244880-0514-11eb-9de6-91d59fe3f1cc.png">
+<br><img width="300" alt="drone11" src="https://user-images.githubusercontent.com/60819602/94944911-e4244880-0514-11eb-8afa-4f2614f47611.png">
+<br><img width="300" alt="drone12" src="https://user-images.githubusercontent.com/60819602/94944913-e4244880-0514-11eb-9de6-91d59fe3f1cc.png">
 
 
 ## Processingで作成したスライダーによるデジタル可変抵抗の制御
@@ -23,9 +23,9 @@
 <br>
 ![スクリーンショット 2015-09-23 8 53 09](https://user-images.githubusercontent.com/60819602/97776474-af56f000-1bab-11eb-9613-1e9a66e282a3.png)<br>
 <br>
-<img width="451" alt="スクリーンショット 2020-10-31 19 19 06" src="https://user-images.githubusercontent.com/60819602/97776731-0362d400-1bae-11eb-8241-6459ef690de2.png">
+<img width="300" alt="スクリーンショット 2020-10-31 19 19 06" src="https://user-images.githubusercontent.com/60819602/97776731-0362d400-1bae-11eb-8241-6459ef690de2.png">
 <br>
 
 ##より大きなドローンを制御
 ここまでの過程で小型のドローンでうまくいくことを確認できたのでより大きなドローンを制御していきます．同様にプロポを分解し，デジタル可変抵抗を接続するところから行っていきます．うまく動いているかどうかの確認はまずはプロペラをつけずにモーターの動きだけで確認すると良いでしょう．その後，外で飛ばす際は200g以上の機体を飛ばす場合はいくつかの法律を確認してから飛ばす必要があります．法律をクリアしている場合でも念のため紐をドローンに結びつけ，制御が効かなくなったら無理やりでも押さえつけられるようにするなど他の人に危険を及ぼさないようにする工夫が必要だと思います．
-<br><img width="275" alt="スクリーンショット 2020-10-31 19 30 04" src="https://user-images.githubusercontent.com/60819602/97776934-b7b12a00-1baf-11eb-97a4-52cc4574c581.png">
+<br><img width="300" alt="スクリーンショット 2020-10-31 19 30 04" src="https://user-images.githubusercontent.com/60819602/97776934-b7b12a00-1baf-11eb-97a4-52cc4574c581.png">
